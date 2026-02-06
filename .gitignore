@@ -1,4 +1,6 @@
 .zira/
 .idea/
 .vscode/
+.gtiignore
 nbproject/
+items.json
